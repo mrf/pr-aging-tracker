@@ -1,0 +1,21 @@
+{
+  "name": "pr-aging-tracker",
+  "version": "1.0.0",
+  "description": "Menu bar app showing your open PRs with visual aging indicators",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging"
+  },
+  "keywords": [
+    "electron",
+    "github",
+    "pull-requests",
+    "menu-bar"
+  ],
+  "author": "mrf",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "repos": [
+    "owner/repo-name",
+    "your-org/another-repo"
+  ],
+  "refreshIntervalMinutes": 5,
+  "thresholds": {
+    "yellow": 1,
+    "orange": 4,
+    "red": 7
+  }
+}
